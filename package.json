@@ -1,0 +1,21 @@
+{
+  "name": "case1",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "@eslint/js": "^9.0.0",
+    "globals": "^15.0.0",
+    "eslint-plugin-security": "^3.0.0",
+    "eslint-plugin-security-node": "^1.1.0",
+    "eslint-plugin-no-secrets": "^1.0.0"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "lint:json": "eslint . -f json -o eslint-report.json"
+  }
+}
